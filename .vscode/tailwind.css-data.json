@@ -1,0 +1,41 @@
+{
+  "version": 1.1,
+  "atDirectives": [
+    {
+      "name": "@theme",
+      "description": "Определяет переменные темы Tailwind CSS 4: цвета, шрифты и прочие design tokens."
+    },
+    {
+      "name": "@utility",
+      "description": "Объявляет пользовательскую утилиту Tailwind CSS 4."
+    },
+    {
+      "name": "@variant",
+      "description": "Объявляет вариант Tailwind CSS 4."
+    },
+    {
+      "name": "@custom-variant",
+      "description": "Объявляет пользовательский вариант Tailwind CSS 4."
+    },
+    {
+      "name": "@plugin",
+      "description": "Подключает плагин Tailwind CSS 4."
+    },
+    {
+      "name": "@source",
+      "description": "Указывает Tailwind CSS 4, где искать классы."
+    },
+    {
+      "name": "@reference",
+      "description": "Импортирует тему Tailwind CSS 4 без генерации CSS, чтобы в файле можно было использовать @apply и theme()."
+    },
+    {
+      "name": "@apply",
+      "description": "Подставляет утилиты Tailwind CSS в обычное CSS-правило."
+    },
+    {
+      "name": "@config",
+      "description": "Указывает файл конфигурации Tailwind CSS."
+    }
+  ]
+}
